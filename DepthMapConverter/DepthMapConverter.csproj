@@ -10,6 +10,11 @@
 
   <ItemGroup>
     <PackageReference Include="OpenTK.GLControl" Version="4.0.2" />
+
+	  <None Update="config.json">
+		  <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+	  </None>
+
   </ItemGroup>
 
 </Project>

@@ -1,0 +1,20 @@
+﻿{
+    "Input": {
+        "File": "DepthMap_14.dat"
+    },
+    "Output": {
+        "File": "result.ply",
+        "Format": "PLY"
+    },
+    "ReflectionModel": "TorranceSparrow",
+    "Light": {
+        "X": 320.0,
+        "Y": 240.0,
+        "Z": 700.0
+    },
+    "Camera": {
+        "X": 320.0,
+        "Y": 240.0,
+        "Z": 900.0
+    }
+}
