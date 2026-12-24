@@ -1,0 +1,12 @@
+﻿.vs/
+bin/
+obj/
+*.user
+*.suo
+*.tmp
+*.log
+
+# Generated 3D models
+*.amf
+*.stl
+*.obj
